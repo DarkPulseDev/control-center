@@ -1,4 +1,4 @@
-# Rafay CC — root-backed iOS-style Control Center
+# Rafay CC — root-backed iOS-style Control Center 
 
 A clean control center overlay for rooted Android. No ads, no dead buttons.
 Toggles work because they run through `su` — the thing third-party apps can't do.
